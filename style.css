@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Geomini:wght@200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geomini:wght@200..800&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  background-color: #202837;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+  
+}
+#all{
+  background-color: lightcyan;
+  padding: 100px 15px;
+  display: flex;
+   justify-content: center; 
+  /* height: 100vh;
+    align-items: center; */
+}
+.container{
+  width: 100%;
+  max-width: 1140px;
+}
+ .row{
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+} 
+.products{
+  display: flex;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+.products .product-box{
+  background-color: white;
+  border-radius: 20px;
+      position: relative;
+      width: 100%;
+}
+.product-box .products-img img{
+  border-radius: 20px 20px 0px 0px;
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+  line-height: 0px;
+}
+.product-cont{
+ 
+ display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.product-cont .color1{
+  color: #8f8f8f;
+}
+.product-cont .color{
+ color: #8f8f8f;
+}
+.product-cont h2{
+font-family: "Geomini", sans-serif;
+font-size: 20px;
+    font-weight: 500;
+     margin-bottom: 20px;
+}
+h3{
+  font-family: "Work Sans", sans-serif;
+  color: #8b283e;
+  font-size: 20px;
+}
+.discount{
+  position: absolute;
+  top: 15px;
+  font-family: "Geomini", sans-serif;
+  background-color: rgb(9, 9, 9);
+  border-radius: 30px;
+  padding: 5px 15px;
+  color: white;
+  left: 15px;
+}
+.price-buy{
+  display: flex;
+  column-gap: 74px;
+      padding: 20px 15px 20px 15px;
+      border-top: solid rgba(237, 234, 234, 0.5);
+}
+.money{
+  display: flex;
+  column-gap: 8px;
+  align-items: center;
+}
+.color1{
+  text-decoration: line-through;
+  font-size: 17px;
+}
+.color {
+  padding-left: 15px;
+}
+h2{
+  padding-left: 15px;
+}
