@@ -86,7 +86,7 @@ h3{
 }
 .price-buy{
   display: flex;
-  column-gap: 74px;
+  justify-content: space-between;
       padding: 20px 15px 20px 15px;
       border-top: solid rgba(237, 234, 234, 0.5);
 }
